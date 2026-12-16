@@ -1,6 +1,6 @@
 
 {
-  "dll_version": "7.1.2",
+  "dll_version": "7.1.5",
   "dll_url": "https://github.com/hungkdz/KnightHub/releases/download/1.0/KitTool_Core_v4.3.kbin",
-  "dll_sha256": "eb06edcdcc93a0716fdbe94f845f36c1a3827b1ca7f45f598e852f79ef86f54f"
+  "dll_sha256": "2c4bc788cc7b850df676db1c212f21a81afc588c8ae3b0f5c22798434a0859a2"
 }
