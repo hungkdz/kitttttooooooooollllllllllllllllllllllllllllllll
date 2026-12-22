@@ -1,6 +1,6 @@
 {
-  "version": "3.0.2",
+  "version": "3.0.3",
   "url": "https://github.com/hungkdz/KnightHub/releases/download/1.0/KitTool_Android_v2.34.zip",
-  "sha256": "e4e9a9bcc445e4fd5cb6ea42c3c71af6ded8adfcd6ef94791f1e55dd01725826",
-  "changelog": "Fix auto lop hoc A/A+, dap bua doi khang, Anti-Ban, fix di bo bat bo & auto sua dung cu"
+  "sha256": "640448cd139c93b348ec25cad3221285aae7075e608daf921e3450226be47731",
+  "changelog": "Them nut Di bo (Walk) / Dich chuyen (TP) ro rang cho bat bo & dao da, fix auto update version"
 }
