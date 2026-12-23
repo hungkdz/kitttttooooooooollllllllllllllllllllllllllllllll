@@ -1,6 +1,6 @@
 {
-    "version":  "3.0.6",
+    "version":  "3.0.8",
     "url":  "https://github.com/hungkdz/KnightHub/releases/download/1.0/KitTool_Android_v2.34.zip",
-    "sha256":  "c397fd3d543c0cfefb94e0d913073e4441863929d05b7666cca4ccd8118f3ee5",
-    "changelog":  "Fix live hot-swap APK khong can tat mo lai + Fix lich su ca \u0026 ZoneId (v3.0.6)"
+    "sha256":  "a101e5f193402dfdac90b4f33ee6baac5a004b60e3e3f72183bec1c7492a6ddc",
+    "changelog":  "Ban test live hot-swap v3.0.8 (chuyen nong UI + Engine khong can khoi dong lai)"
 }
