@@ -1,6 +1,6 @@
 {
-  "version": "3.0.4",
-  "url": "https://github.com/hungkdz/KnightHub/releases/download/1.0/KitTool_Android_v2.34.zip",
-  "sha256": "41b0dec741f099bc1f1dea8870ec7f2d54fd768681ce689a13bf42e2eb56a519",
-  "changelog": "Them nut Di bo (Walk) / Dich chuyen (TP) ro rang cho bat bo & dao da, fix auto update version"
+    "version":  "3.0.5",
+    "url":  "https://github.com/hungkdz/KnightHub/releases/download/1.0/KitTool_Android_v2.34.zip",
+    "sha256":  "25d52d0adcf93e260c44ca8e9e780c3c8c4e6e22a3848ecdd1c4ad30e3816486",
+    "changelog":  "Fix lich su cau ca ghi du tung con va dung ZoneId (hot-swap v3.0.5)"
 }
