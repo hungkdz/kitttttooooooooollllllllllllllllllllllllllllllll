@@ -1,6 +1,6 @@
 {
-    "version":  "3.0.9",
+    "version":  "3.0.10",
     "url":  "https://github.com/hungkdz/KnightHub/releases/download/1.0/KitTool_Android_v2.34.zip",
-    "sha256":  "2bd6a6396d68df762550f6261c47098665d678b6cff50ecad4e5d15e5592e93a",
-    "changelog":  "Them tinh nang Discord Webhook o tab Cau ca (v3.0.9)"
+    "sha256":  "e7a9b207ca30a718a40c68b404b9f316572da9d81141051a46847994089aee6e",
+    "changelog":  "Nang cap Discord Webhook Embed (Player/Ten/Bong/Nen/Footer) + Tach muc rieng + Loc bong 1-7 (v3.0.10)"
 }
