@@ -1,6 +1,6 @@
 {
-    "version":  "3.0.8",
+    "version":  "3.0.9",
     "url":  "https://github.com/hungkdz/KnightHub/releases/download/1.0/KitTool_Android_v2.34.zip",
-    "sha256":  "a101e5f193402dfdac90b4f33ee6baac5a004b60e3e3f72183bec1c7492a6ddc",
-    "changelog":  "Ban test live hot-swap v3.0.8 (chuyen nong UI + Engine khong can khoi dong lai)"
+    "sha256":  "2bd6a6396d68df762550f6261c47098665d678b6cff50ecad4e5d15e5592e93a",
+    "changelog":  "Them tinh nang Discord Webhook o tab Cau ca (v3.0.9)"
 }
