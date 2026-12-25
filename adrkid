@@ -1,6 +1,6 @@
 {
-  "version": "3.0.13",
+  "version": "3.0.14",
   "url": "https://github.com/hungkdz/KnightHub/releases/download/1.0/KitTool_Android_v2.34.zip",
-  "sha256": "890ad9e38b5d81bf16dc30fc0813ee2ba85bcce8ccd935a704866de2d4d59677",
-  "changelog": "Nang cap font Segoe UI sac net HiDPI giong ban PC + thu gon can doi cac muc trong Page (v3.0.13)"
+  "sha256": "9029fb8d3e5c7117d3e0b9605ff8d7c4499e093f90b61723f3095a5b24db2e16",
+  "changelog": "Fix vang khi chuyen van mini game & toi uu treo lau dai + fix bam logo mo UI + giao dien nhap Key moi + textbox sat ban phim (v3.0.14)"
 }
