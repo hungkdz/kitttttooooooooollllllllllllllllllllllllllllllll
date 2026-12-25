@@ -1,6 +1,6 @@
 {
-  "version": "3.0.14",
+  "version": "3.0.15",
   "url": "https://github.com/hungkdz/KnightHub/releases/download/1.0/KitTool_Android_v2.34.zip",
-  "sha256": "9029fb8d3e5c7117d3e0b9605ff8d7c4499e093f90b61723f3095a5b24db2e16",
-  "changelog": "Fix vang khi chuyen van mini game & toi uu treo lau dai + fix bam logo mo UI + giao dien nhap Key moi + textbox sat ban phim (v3.0.14)"
+  "sha256": "9560c2a2be39e96a0f9acb757677205ca0594fe33b91199a429cd9c6c8ee9790",
+  "changelog": "Fix tu dong bat bo / vot the an nut vot UI de hien dialog sua do khi het do ben + khung nhap Key moi gon dep + textbox nen trang nut OK den (v3.0.15)"
 }
