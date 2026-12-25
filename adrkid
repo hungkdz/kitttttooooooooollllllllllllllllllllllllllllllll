@@ -1,6 +1,6 @@
 {
-    "version":  "3.0.10",
-    "url":  "https://github.com/hungkdz/KnightHub/releases/download/1.0/KitTool_Android_v2.34.zip",
-    "sha256":  "e7a9b207ca30a718a40c68b404b9f316572da9d81141051a46847994089aee6e",
-    "changelog":  "Nang cap Discord Webhook Embed (Player/Ten/Bong/Nen/Footer) + Tach muc rieng + Loc bong 1-7 (v3.0.10)"
+  "version": "3.0.11",
+  "url": "https://github.com/hungkdz/KnightHub/releases/download/1.0/KitTool_Android_v2.34.zip",
+  "sha256": "ace9defba90fa18a2cd1708f2b7c58444cea9e8a1afef288140dd51312fa2c13",
+  "changelog": "Cap nhat giao dien Kit Ferrari UI (mac dinh) + tuy chon Model Ferrari 3D & Animation mo dau trong Cai dat (v3.0.11)"
 }
