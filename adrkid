@@ -1,6 +1,6 @@
 {
-  "version": "3.0.12",
+  "version": "3.0.13",
   "url": "https://github.com/hungkdz/KnightHub/releases/download/1.0/KitTool_Android_v2.34.zip",
-  "sha256": "e1b75d9bb1eb7755fcb60b4048c295eaff31265dff4315459a03527d7f02cf05",
-  "changelog": "Phong to kich thuoc chu, the va toan bo chi tiet giao dien Kit Ferrari UI Android (v3.0.12)"
+  "sha256": "890ad9e38b5d81bf16dc30fc0813ee2ba85bcce8ccd935a704866de2d4d59677",
+  "changelog": "Nang cap font Segoe UI sac net HiDPI giong ban PC + thu gon can doi cac muc trong Page (v3.0.13)"
 }
