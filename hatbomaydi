@@ -1,6 +1,5 @@
-
 {
-  "dll_version": "7.1.8",
+  "dll_version": "7.1.9",
   "dll_url": "https://github.com/hungkdz/KnightHub/releases/download/1.0/KitToolModult.xbin",
-  "dll_sha256": "7881daceaae2713872bb1098fef90ebb81ca4fd08be20e50f35aae33907c2313"
+  "dll_sha256": "a151e2e819be9009da79f6421db128372cec9f462f0939ffc2f1d5fcb5d139f6"
 }
