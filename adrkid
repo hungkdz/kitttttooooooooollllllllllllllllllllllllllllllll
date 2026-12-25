@@ -1,6 +1,6 @@
 {
-  "version": "3.0.11",
+  "version": "3.0.12",
   "url": "https://github.com/hungkdz/KnightHub/releases/download/1.0/KitTool_Android_v2.34.zip",
-  "sha256": "ace9defba90fa18a2cd1708f2b7c58444cea9e8a1afef288140dd51312fa2c13",
-  "changelog": "Cap nhat giao dien Kit Ferrari UI (mac dinh) + tuy chon Model Ferrari 3D & Animation mo dau trong Cai dat (v3.0.11)"
+  "sha256": "e1b75d9bb1eb7755fcb60b4048c295eaff31265dff4315459a03527d7f02cf05",
+  "changelog": "Phong to kich thuoc chu, the va toan bo chi tiet giao dien Kit Ferrari UI Android (v3.0.12)"
 }
