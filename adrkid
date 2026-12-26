@@ -1,6 +1,6 @@
 {
-    "version":  "3.0.18",
+    "version":  "3.0.19",
     "url":  "https://github.com/hungkdz/KnightHub/releases/download/1.0/KitTool_Android_v2.34.zip",
-    "sha256":  "d170518ba1a626f59d238777ad6e510ecd955e2f77e63af22ab453110aa5cb9e",
-    "changelog":  "Hotfix v3.0.18: mo khoa toan bo tinh nang tren moi map \u0026 moi may ARM64 (fix ket trang thai loading DialogBoxLoading.fadeType + IsAliveUnityObject tuong thich PAC/split APK + ho tro day du 13 class Actor*Player) + giu fix chong vang chuyen van mini-game"
+    "sha256":  "e34497f691f96cede935b09e63e32bc7481089221f91e7ef64237aaa844f63c9",
+    "changelog":  "Hotfix v3.0.19: sua kiem tra ActorControl (plain C# object) trong ResolvePlayerComponents -\u003e khoi phuc 100% tinh nang Di chuyen/Cau ca/Khai thac/Bat bo/Nhat the/Teleport/Theo sau + chong vang chuyen van mini-game"
 }
