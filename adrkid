@@ -1,6 +1,6 @@
 {
-  "version": "3.0.16",
-  "url": "https://github.com/hungkdz/KnightHub/releases/download/1.0/KitTool_Android_v2.34.zip",
-  "sha256": "47e65dd1b26528f7985f2468d400ebef6450998f90eac0858ed1d88489bf4065",
-  "changelog": "Them Theo sau va Theo sau + Day trong tab Game (chon muc tieu danh sach on dinh + doi muc tieu nhanh) + fix giat giao dien khi keo vuot ra mep man hinh (v3.0.16)"
+    "version":  "3.0.17",
+    "url":  "https://github.com/hungkdz/KnightHub/releases/download/1.0/KitTool_Android_v2.34.zip",
+    "sha256":  "21dedbf56b4c54b0f3bf892d5291da2f1c92f0f89f2562b51c609d847aa649b5",
+    "changelog":  "Fix triet de loi vang game khi chuyen map/van mini-game (Game Party): go siglongjmp khoi luong IL2CPP/GC, kiem tra song Unity object bang vtable libunity.so, them 6 hook ngat chuyen canh som, sua ghi tran ActorKMGPlayer \u0026 gia co And64InlineHook (v3.0.17)"
 }
