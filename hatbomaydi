@@ -1,7 +1,7 @@
 {
-  "dll_version": "7.2.4",
+  "dll_version": "7.2.5",
   "dll_url": "https://github.com/hungkdz/KnightHub/releases/download/1.0/KitToolModult.xbin",
-  "dll_sha256": "0f0edbfe2ceee073d2883835189d9f308546f3c61d5641eccdd60dcac27c8c03",
+  "dll_sha256": "c896cce56ccd34e129abe1e2c1ab927afe585b42ab07970f1a072e19b0ed8b77",
   "loader_version": "1.3",
   "loader_url": "https://github.com/hungkdz/FluentUIforJS/releases/download/1/KitTool_Loader_obf.exe",
   "loader_sha256": "8bd624c45b696678033d951a19762762e82e4ca01f629b968f71e2fab12a9a6f"
